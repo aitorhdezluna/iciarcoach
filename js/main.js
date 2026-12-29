@@ -89,7 +89,7 @@
       }
     }), { threshold: .25 });
 
-    d.querySelectorAll('.reveal, .end__line').forEach(el => io.observe(el));
+    d.querySelectorAll('.reveal, .end__line, .charla__tri').forEach(el => io.observe(el));
   }
 
   /* testimonios */

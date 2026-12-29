@@ -126,6 +126,21 @@ summary::before{content:"";position:absolute;right:.2rem;top:50%;width:.9rem;hei
 details[open] summary::before{transform:rotate(0)}
 details p{padding:0 0 1.6rem;max-width:40rem}
 
+/* charla grabada */
+.charla{background:var(--arena);padding:3.5rem var(--pad)}
+.charla__k{font:italic 300 1.1rem var(--serif);margin-bottom:.6rem}
+.charla .h2{text-wrap:balance;margin-bottom:1.2rem}
+.charla__p{max-width:36rem}
+.charla__d{font:300 1.25rem/1.45 var(--serif);margin:1.2rem 0 1.5rem}
+.charla__d strong{font-weight:500;color:var(--bosque)}
+.charla__s{font-size:.85rem;line-height:1.6;margin-top:1rem;max-width:30rem}
+.charla__tri{display:none;width:100%;max-width:19rem;height:auto;justify-self:center;overflow:visible}
+.charla__tri path{fill:none;stroke:var(--terracota);stroke-width:1.5;stroke-linecap:round}
+.js .charla__tri path{stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 1.3s var(--ease)}
+.js .charla__tri.draw path{stroke-dashoffset:0}
+.charla__tri path:nth-child(2){transition-delay:.45s}.charla__tri path:nth-child(3){transition-delay:.9s}
+.charla__tri text{font:italic 300 27px var(--serif);fill:var(--carbon)}
+
 /* regalo */
 .gift{background:var(--carbon);color:var(--marfil);padding:8rem var(--pad);min-height:100svh;display:flex;flex-direction:column;justify-content:center;gap:1.5rem}
 .gift__k{font:italic 300 1.1rem var(--serif);color:var(--arena)}
@@ -198,6 +213,8 @@ body{font-size:1.125rem}
  .voces{padding-block:9rem}
  .voces{padding-block:9rem}.voces__stage{max-width:62rem}
 .faq{margin-left:auto;margin-right:auto}
+.charla{padding-block:5rem;display:grid;grid-template-columns:7fr 4fr;gap:clamp(2rem,6vw,7rem);align-items:center}
+.charla__tri{display:block}
 .end{padding-top:12rem}
 .end__newsletter{grid-template-columns:minmax(0,1fr) auto;align-items:center;column-gap:3rem}
 .end__newsletter h2,.end__newsletter p{grid-column:1}
@@ -214,7 +231,7 @@ html{scroll-behavior:auto}
 *{transition-duration:.01ms!important}
  .js .line>span{transform:none}.js .reveal{clip-path:none}.pause__t .w{opacity:1}
  .js .line>span{transform:none}.js .reveal img{clip-path:none}.pause__t .w{opacity:1}
-.end__line path{stroke-dashoffset:0}
+.end__line path,.js .charla__tri path{stroke-dashoffset:0}
 }
 
 /* páginas legales */
